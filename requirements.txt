@@ -1,0 +1,12 @@
+# Host Expert BD dependencies
+# Recommended Python: 3.11 (original runtime.txt)
+# Railway start command: python bot.py (original Procfile / railway.json)
+pyTelegramBotAPI
+requests
+cryptography
+flask
+APScheduler
+PyGithub
+psutil
+Pillow
+curl_cffi
